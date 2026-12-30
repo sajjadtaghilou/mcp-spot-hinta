@@ -1,0 +1,290 @@
+[
+  {
+    "Rank": 5,
+    "DateTime": "2026-12-23T00:00:00+02:00",
+    "PriceNoTax": 0.021,
+    "PriceWithTax": 0.02635
+  },
+  {
+    "Rank": 4,
+    "DateTime": "2026-12-23T01:00:00+02:00",
+    "PriceNoTax": 0.018,
+    "PriceWithTax": 0.02259
+  },
+  {
+    "Rank": 2,
+    "DateTime": "2026-12-23T02:00:00+02:00",
+    "PriceNoTax": 0.015,
+    "PriceWithTax": 0.01882
+  },
+  {
+    "Rank": 1,
+    "DateTime": "2026-12-23T03:00:00+02:00",
+    "PriceNoTax": 0.014,
+    "PriceWithTax": 0.01757
+  },
+  {
+    "Rank": 3,
+    "DateTime": "2026-12-23T04:00:00+02:00",
+    "PriceNoTax": 0.016,
+    "PriceWithTax": 0.02008
+  },
+  {
+    "Rank": 6,
+    "DateTime": "2026-12-23T05:00:00+02:00",
+    "PriceNoTax": 0.022,
+    "PriceWithTax": 0.02761
+  },
+  {
+    "Rank": 8,
+    "DateTime": "2026-12-23T06:00:00+02:00",
+    "PriceNoTax": 0.045,
+    "PriceWithTax": 0.05647
+  },
+  {
+    "Rank": 15,
+    "DateTime": "2026-12-23T07:00:00+02:00",
+    "PriceNoTax": 0.089,
+    "PriceWithTax": 0.11169
+  },
+  {
+    "Rank": 19,
+    "DateTime": "2026-12-23T08:00:00+02:00",
+    "PriceNoTax": 0.121,
+    "PriceWithTax": 0.15185
+  },
+  {
+    "Rank": 18,
+    "DateTime": "2026-12-23T09:00:00+02:00",
+    "PriceNoTax": 0.104,
+    "PriceWithTax": 0.13052
+  },
+  {
+    "Rank": 14,
+    "DateTime": "2026-12-23T10:00:00+02:00",
+    "PriceNoTax": 0.078,
+    "PriceWithTax": 0.09789
+  },
+  {
+    "Rank": 12,
+    "DateTime": "2026-12-23T11:00:00+02:00",
+    "PriceNoTax": 0.064,
+    "PriceWithTax": 0.08032
+  },
+  {
+    "Rank": 10,
+    "DateTime": "2026-12-23T12:00:00+02:00",
+    "PriceNoTax": 0.058,
+    "PriceWithTax": 0.07279
+  },
+  {
+    "Rank": 11,
+    "DateTime": "2026-12-23T13:00:00+02:00",
+    "PriceNoTax": 0.061,
+    "PriceWithTax": 0.07655
+  },
+  {
+    "Rank": 13,
+    "DateTime": "2026-12-23T14:00:00+02:00",
+    "PriceNoTax": 0.072,
+    "PriceWithTax": 0.09036
+  },
+  {
+    "Rank": 16,
+    "DateTime": "2026-12-23T15:00:00+02:00",
+    "PriceNoTax": 0.095,
+    "PriceWithTax": 0.11922
+  },
+  {
+    "Rank": 20,
+    "DateTime": "2026-12-23T16:00:00+02:00",
+    "PriceNoTax": 0.138,
+    "PriceWithTax": 0.17319
+  },
+  {
+    "Rank": 22,
+    "DateTime": "2026-12-23T17:00:00+02:00",
+    "PriceNoTax": 0.186,
+    "PriceWithTax": 0.23343
+  },
+  {
+    "Rank": 24,
+    "DateTime": "2026-12-23T18:00:00+02:00",
+    "PriceNoTax": 0.224,
+    "PriceWithTax": 0.28112
+  },
+  {
+    "Rank": 23,
+    "DateTime": "2026-12-23T19:00:00+02:00",
+    "PriceNoTax": 0.198,
+    "PriceWithTax": 0.24849
+  },
+  {
+    "Rank": 21,
+    "DateTime": "2026-12-23T20:00:00+02:00",
+    "PriceNoTax": 0.142,
+    "PriceWithTax": 0.17821
+  },
+  {
+    "Rank": 17,
+    "DateTime": "2026-12-23T21:00:00+02:00",
+    "PriceNoTax": 0.096,
+    "PriceWithTax": 0.12048
+  },
+  {
+    "Rank": 9,
+    "DateTime": "2026-12-23T22:00:00+02:00",
+    "PriceNoTax": 0.054,
+    "PriceWithTax": 0.06777
+  },
+  {
+    "Rank": 7,
+    "DateTime": "2026-12-23T23:00:00+02:00",
+    "PriceNoTax": 0.033,
+    "PriceWithTax": 0.04142
+  },
+  {
+    "Rank": 6,
+    "DateTime": "2026-12-24T00:00:00+02:00",
+    "PriceNoTax": 0.019,
+    "PriceWithTax": 0.02384
+  },
+  {
+    "Rank": 4,
+    "DateTime": "2026-12-24T01:00:00+02:00",
+    "PriceNoTax": 0.016,
+    "PriceWithTax": 0.02008
+  },
+  {
+    "Rank": 3,
+    "DateTime": "2026-12-24T02:00:00+02:00",
+    "PriceNoTax": 0.013,
+    "PriceWithTax": 0.01631
+  },
+  {
+    "Rank": 1,
+    "DateTime": "2026-12-24T03:00:00+02:00",
+    "PriceNoTax": 0.012,
+    "PriceWithTax": 0.01506
+  },
+  {
+    "Rank": 3,
+    "DateTime": "2026-12-24T04:00:00+02:00",
+    "PriceNoTax": 0.013,
+    "PriceWithTax": 0.01631
+  },
+  {
+    "Rank": 5,
+    "DateTime": "2026-12-24T05:00:00+02:00",
+    "PriceNoTax": 0.017,
+    "PriceWithTax": 0.02133
+  },
+  {
+    "Rank": 8,
+    "DateTime": "2026-12-24T06:00:00+02:00",
+    "PriceNoTax": 0.028,
+    "PriceWithTax": 0.03514
+  },
+  {
+    "Rank": 15,
+    "DateTime": "2026-12-24T07:00:00+02:00",
+    "PriceNoTax": 0.041,
+    "PriceWithTax": 0.05146
+  },
+  {
+    "Rank": 19,
+    "DateTime": "2026-12-24T08:00:00+02:00",
+    "PriceNoTax": 0.052,
+    "PriceWithTax": 0.06526
+  },
+  {
+    "Rank": 18,
+    "DateTime": "2026-12-24T09:00:00+02:00",
+    "PriceNoTax": 0.047,
+    "PriceWithTax": 0.05898
+  },
+  {
+    "Rank": 14,
+    "DateTime": "2026-12-24T10:00:00+02:00",
+    "PriceNoTax": 0.039,
+    "PriceWithTax": 0.04894
+  },
+  {
+    "Rank": 12,
+    "DateTime": "2026-12-24T11:00:00+02:00",
+    "PriceNoTax": 0.034,
+    "PriceWithTax": 0.04267
+  },
+  {
+    "Rank": 10,
+    "DateTime": "2026-12-24T12:00:00+02:00",
+    "PriceNoTax": 0.031,
+    "PriceWithTax": 0.0389
+  },
+  {
+    "Rank": 11,
+    "DateTime": "2026-12-24T13:00:00+02:00",
+    "PriceNoTax": 0.032,
+    "PriceWithTax": 0.04016
+  },
+  {
+    "Rank": 13,
+    "DateTime": "2026-12-24T14:00:00+02:00",
+    "PriceNoTax": 0.036,
+    "PriceWithTax": 0.04518
+  },
+  {
+    "Rank": 16,
+    "DateTime": "2026-12-24T15:00:00+02:00",
+    "PriceNoTax": 0.044,
+    "PriceWithTax": 0.05522
+  },
+  {
+    "Rank": 20,
+    "DateTime": "2026-12-24T16:00:00+02:00",
+    "PriceNoTax": 0.058,
+    "PriceWithTax": 0.07279
+  },
+  {
+    "Rank": 22,
+    "DateTime": "2026-12-24T17:00:00+02:00",
+    "PriceNoTax": 0.071,
+    "PriceWithTax": 0.0891
+  },
+  {
+    "Rank": 24,
+    "DateTime": "2026-12-24T18:00:00+02:00",
+    "PriceNoTax": 0.083,
+    "PriceWithTax": 0.10416
+  },
+  {
+    "Rank": 23,
+    "DateTime": "2026-12-24T19:00:00+02:00",
+    "PriceNoTax": 0.076,
+    "PriceWithTax": 0.09538
+  },
+  {
+    "Rank": 21,
+    "DateTime": "2026-12-24T20:00:00+02:00",
+    "PriceNoTax": 0.061,
+    "PriceWithTax": 0.07655
+  },
+  {
+    "Rank": 17,
+    "DateTime": "2026-12-24T21:00:00+02:00",
+    "PriceNoTax": 0.045,
+    "PriceWithTax": 0.05647
+  },
+  {
+    "Rank": 9,
+    "DateTime": "2026-12-24T22:00:00+02:00",
+    "PriceNoTax": 0.029,
+    "PriceWithTax": 0.03639
+  },
+  {
+    "Rank": 7,
+    "DateTime": "2026-12-24T23:00:00+02:00",
+    "PriceNoTax": 0.021,
+    "PriceWithTax": 0.02635
+  }
+]
